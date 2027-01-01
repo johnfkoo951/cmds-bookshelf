@@ -2,6 +2,9 @@
 
 🇬🇧 English | [🇰🇷 한국어](README.ko.md)
 
+> [!IMPORTANT]
+> **CMDS Bookshelf is now [CMDS Bases](https://github.com/johnfkoo951/cmds-bases).** The plugin has more than one view now, so it has a wider name. Install CMDS Bases from the [community directory](https://community.obsidian.md/plugins/cmds-bases): it takes over the settings on its first run, and Bases you already made keep working. This repository gets no more updates.
+
 Your Obsidian book notes as a shelf of real spines, each drawn to its actual size in millimetres, in the app and on the web.
 
 ![Book notes shown as spines on a shelf in Obsidian](docs/obsidian-shelf.jpg)

@@ -2,6 +2,9 @@
 
 [🇬🇧 English](README.md) | 🇰🇷 한국어
 
+> [!IMPORTANT]
+> **CMDS Bookshelf는 [CMDS Bases](https://github.com/johnfkoo951/cmds-bases)가 되었습니다.** 보기가 여럿이 되어 이름을 넓혔습니다. [커뮤니티 페이지](https://community.obsidian.md/plugins/cmds-bases)에서 CMDS Bases를 설치하면 처음 켤 때 설정을 가져오고, 이미 만든 Base는 그대로 열립니다. 이 저장소는 더 업데이트하지 않습니다.
+
 옵시디언의 책 노트를 실제 책등과 실제 크기(mm)로 꽂은 책장입니다. 옵시디언 안에서도, 웹에서도 봅니다.
 
 ![옵시디언에서 책 노트를 책등으로 꽂아 본 화면](docs/obsidian-shelf.jpg)
